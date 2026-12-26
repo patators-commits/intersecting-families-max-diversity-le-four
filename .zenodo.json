@@ -1,0 +1,32 @@
+{
+  "title": "Sharp Maximum Diversity Bound C(n - 3, k - 2) for Intersecting k-Uniform Families (2 <= k <= 4, 4k < n)",
+  "upload_type": "software",
+  "description": "<p>Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide) proving that for every intersecting k-uniform set family F on Fin n with 2 <= k <= 4 and 4k < n, the diversity |F| - max_x |{F in F : x in F}| is at most binomial(n - 3, k - 2).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "extremal set theory",
+    "intersecting families",
+    "diversity",
+    "Erdos-Ko-Rado"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/intersecting-families-max-diversity-le-four",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

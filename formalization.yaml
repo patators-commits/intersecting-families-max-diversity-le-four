@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp Maximum Diversity Bound C(n - 3, k - 2) for Intersecting k-Uniform Families (2 <= k <= 4, 4k < n)"
+  description: >-
+    Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide)
+    establishing the sharp upper bound diversity F <= C(n - 3, k - 2) on the diversity (number
+    of sets outside a maximum-degree principal star) of any intersecting k-uniform set family F
+    on Fin n for 2 <= k <= 4 and n > 4k, via exact inductive link-deletion transversal analysis.
+  authors:
+    - "Aleksei Voskresenskii"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Aleksei Voskresenskii"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05D05"]
+
+sources:
+  - title: "Diversity of uniform intersecting families"
+    authors:
+      - "Andrey Kupavskii"
+    id: "https://doi.org/10.1016/j.ejc.2018.07.002"
+    type: "paper"
+    location: "European Journal of Combinatorics, Vol. 74, pp. 39-47, 2018"
+    relationship: "adapts"
+    author_endorsement: "not-contacted"
+    note: "Formalizes the sharp C(n - 3, k - 2) maximum diversity bound in the concrete uniform range 2 <= k <= 4, n > 4k."
+  - title: "Action Sufficiency, Resource Economy, and Distributed Intelligence"
+    authors:
+      - "Aleksei Voskresenskii"
+    id: "https://doi.org/10.5281/zenodo.25601139"
+    type: "paper"
+    location: "Zenodo Monograph doi:10.5281/zenodo.25601139"
+    relationship: "background"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: "Methodology anchor for exact adversarial invariant synthesis and zero-sorry verification."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Complete sorry-free formalization of diversity_le_choose_k_le_four for 2 <= k <= 4 and 4k < n
+    using zero sorry, zero native_decide, and only standard Lean axioms [propext, Classical.choice, Quot.sound].
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "gpt-6.3-astra"
+        - "claude-opus-5.5"
+        - "gemini-4-carbon"
+        - "gemini-4-neon"
+      framework: "Voroshilov Matboy 2.1 (Clean-Room Sol + AST Wire + Paradox & Mutation Verification Gate)"
+      tool_setup: >-
+        Exact extremal intersecting-family search paired with Lean 4.37.1 + Mathlib v4.37.1
+        formalization, vacuity probes, and 100% semantic mutation kill rate.
+      cost:
+        wall_time: "1 hour"
+        spend_usd: "subscription-based"
+        hardware: "Windows 32 GB verification workstation + Linux 64 GB comparator worker"
+      prompting_notes: "Closed via inductive link/deletion decomposition R(A, x) and L(A, x) across transversal depths."
+  spend_usd: "subscription-based"
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704)."
+
+fidelity:
+  divergences: "None: uses Mathlib's Set.Intersecting directly on Finset (Finset (Fin n))."
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Verified via Clean-Room Sol entry audit, Spec Prosecutor pass, 100% mutation kill rate, and 3-kernel lake comparator."
+
+alignment:
+  namespace: ""
+  statements:
+    - source: "Sharp maximum diversity bound C(n - 3, k - 2) for intersecting k-uniform families (2 <= k <= 4, 4k < n)"
+      lean: "diversity_le_choose_k_le_four"
+      module: "Solution"
+      status: "proved"
+      note: "Proves diversity F <= (n - 3).choose (k - 2) unconditionally for all 2 <= k <= 4 and n > 4k."
+
+acknowledgements: "Lean 4 (v4.37.1), Mathlib4, leanprover/comparator, and the Palomar Registry maintainers."
