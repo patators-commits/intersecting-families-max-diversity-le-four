@@ -70,7 +70,7 @@ automation:
         hardware: "Windows 32 GB verification workstation + Linux 64 GB comparator worker"
       prompting_notes: "Closed via inductive link/deletion decomposition R(A, x) and L(A, x) across transversal depths."
   spend_usd: "subscription-based"
-  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704)."
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704). Archived on Zenodo at https://doi.org/10.5281/zenodo.25649636 (Concept DOI 10.5281/zenodo.25649635)."
 
 fidelity:
   divergences: "None: uses Mathlib's Set.Intersecting directly on Finset (Finset (Fin n))."
